@@ -1,4 +1,4 @@
-#### [메인](https://github.com/HONGDAE-OBJECT/OOP/wiki)
+## [메인 페이지](https://github.com/HONGDAE-OBJECT/OOP/wiki)
 
 # 0주차
 #### [소개](소개)	
