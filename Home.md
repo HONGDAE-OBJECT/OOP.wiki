@@ -21,22 +21,17 @@ Welcome to the OBJECT wiki!
 * [[chapter 9] ]()
 
 ## 5주차
-* [[chapter 8] ]()
+* [[chapter 10] ]()
+* [[chapter 11] ]()
 
 ## 6주차
-* [[chapter 9] ]()
-* [[chapter 10] ]()
+* [[chapter 12] ]()
+* [[chapter 13] ]()
 
 ## 7주차
-* [[chapter 11] ]()
-* [[chapter 12] ]()
-
-## 8주차
-* [[chapter 13] ]()
 * [[chapter 14] ]()
-
-## 9주차
 * [[chapter 15] ]()
+
 
 
 
