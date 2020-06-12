@@ -17,8 +17,8 @@ Welcome to the OBJECT wiki!
 * [[6장] 메시지와 인터페이스](https://github.com/HONGDAE-OBJECT/OOP/wiki/6장) 
 
 ## 4주차
-* [[chapter 7장] 객체 분해](https://github.com/HONGDAE-OBJECT/OOP/wiki/7장)
-* [[chapter 8장] 의존성 관리하기](https://github.com/HONGDAE-OBJECT/OOP/wiki/8장)
+* [[7장] 객체 분해](https://github.com/HONGDAE-OBJECT/OOP/wiki/7장)
+* [[8장] 의존성 관리하기](https://github.com/HONGDAE-OBJECT/OOP/wiki/8장)
 
 ## 5주차
 * [[9장] 유연한 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/9장)
