@@ -1,8 +1,8 @@
 Welcome to the OBJECT wiki!
 
 ## 0주차 들어가기 
-* [스터디 진행 방식]()
-* [오프라인 모임]()
+* [스터디 진행 방식](https://github.com/HONGDAE-OBJECT/OOP/wiki/소개)
+* [질문정리](https://github.com/HONGDAE-OBJECT/OOP/wiki/질문정리)
 
 ## 1주차
 * [[chapter 1] ]()
