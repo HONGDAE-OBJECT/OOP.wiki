@@ -3,6 +3,7 @@ Welcome to the OBJECT wiki!
 ## 0주차 들어가기 
 * [스터디 진행 방식](https://github.com/HONGDAE-OBJECT/OOP/wiki/소개)
 * [질문정리](https://github.com/HONGDAE-OBJECT/OOP/wiki/질문정리)
+* [마크다운 샘플](https://github.com/HONGDAE-OBJECT/OOP/wiki/마크다운샘플)
 
 ## 1주차
 * [[1장] 객체, 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/1장)
