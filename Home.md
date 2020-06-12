@@ -5,8 +5,8 @@ Welcome to the OBJECT wiki!
 * [질문정리](https://github.com/HONGDAE-OBJECT/OOP/wiki/질문정리)
 
 ## 1주차
-* [[chapter 1] ]()
-* [[chapter 3] ]()
+* [[chapter 1] 객체, 설계]()
+* [[chapter 3] 객체지향 프로그래밍]()
 
 ## 2주차
 * [[chapter 4] ]()
