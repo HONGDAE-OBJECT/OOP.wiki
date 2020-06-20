@@ -6,16 +6,16 @@
 * [벌금내역](https://github.com/HONGDAE-OBJECT/OOP/wiki/벌금내역)
 
 ## 1주차
-* [[1장] 객체, 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/1장)
-* [[2장] 객체지향 프로그래밍](https://github.com/HONGDAE-OBJECT/OOP/wiki/2장)
+* [[1장] 객체, 설계 @김유철](https://github.com/HONGDAE-OBJECT/OOP/wiki/1장)
+* [[2장] 객체지향 프로그래밍 @박종민](https://github.com/HONGDAE-OBJECT/OOP/wiki/2장)
 
 ## 2주차
-* [[3장] 역할, 책임, 협력](https://github.com/HONGDAE-OBJECT/OOP/wiki/3장)
-* [[4장] 설계 품질과 트레이드오프](https://github.com/HONGDAE-OBJECT/OOP/wiki/4장)
+* [[3장] 역할, 책임, 협력 @구자룡](https://github.com/HONGDAE-OBJECT/OOP/wiki/3장)
+* [[4장] 설계 품질과 트레이드오프 @고태희](https://github.com/HONGDAE-OBJECT/OOP/wiki/4장)
 
 ## 3주차
-* [[5장] 책임 할당하기](https://github.com/HONGDAE-OBJECT/OOP/wiki/5장) 
-* [[6장] 메시지와 인터페이스](https://github.com/HONGDAE-OBJECT/OOP/wiki/6장) 
+* [[5장] 책임 할당하기 @석기명](https://github.com/HONGDAE-OBJECT/OOP/wiki/5장) 
+* [[6장] 메시지와 인터페이스 @남현우](https://github.com/HONGDAE-OBJECT/OOP/wiki/6장) 
 
 ## 4주차
 * [[7장] 객체 분해](https://github.com/HONGDAE-OBJECT/OOP/wiki/7장)
