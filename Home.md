@@ -12,18 +12,18 @@
 ## 2주차
 * [[3장] 역할, 책임, 협력 @구자룡](https://github.com/HONGDAE-OBJECT/OOP/wiki/3장)
 * [[4장] 설계 품질과 트레이드오프 @고태희](https://github.com/HONGDAE-OBJECT/OOP/wiki/4장)
+* [[5장] 책임 할당하기 @석기명](https://github.com/HONGDAE-OBJECT/OOP/wiki/5장) 
 
 ## 3주차
-* [[5장] 책임 할당하기 @석기명](https://github.com/HONGDAE-OBJECT/OOP/wiki/5장) 
 * [[6장] 메시지와 인터페이스 @남현우](https://github.com/HONGDAE-OBJECT/OOP/wiki/6장) 
-
-## 4주차
 * [[7장] 객체 분해](https://github.com/HONGDAE-OBJECT/OOP/wiki/7장)
 * [[8장] 의존성 관리하기](https://github.com/HONGDAE-OBJECT/OOP/wiki/8장)
 
-## 5주차
+## 4주차
 * [[9장] 유연한 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/9장)
 * [[10장] 상속과 코드 재사용](https://github.com/HONGDAE-OBJECT/OOP/wiki/10장)
+
+## 5주차
 
 ## 6주차
 * [[11장] 합성과 유연한 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/11장)
