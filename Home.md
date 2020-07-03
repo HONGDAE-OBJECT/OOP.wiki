@@ -22,18 +22,15 @@
 ## 4주차
 * [[9장] 유연한 설계 @구자룡](https://github.com/HONGDAE-OBJECT/OOP/wiki/9장)
 * [[10장] 상속과 코드 재사용 @고태희](https://github.com/HONGDAE-OBJECT/OOP/wiki/10장)
+* [[11장] 합성과 유연한 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/11장)
 
 ## 5주차
-
-## 6주차
-* [[11장] 합성과 유연한 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/11장)
 * [[12장] 다형성](https://github.com/HONGDAE-OBJECT/OOP/wiki/12장)
-
-## 7주차
 * [[13장] 서브클래싱과 서브타이핑](https://github.com/HONGDAE-OBJECT/OOP/wiki/13장)
 * [[14장] 일관성 있는 협력](https://github.com/HONGDAE-OBJECT/OOP/wiki/14장)
 
-## 8주차
+## 6주차
 * [[15장] 디자인 패턴과 프레임워크](https://github.com/HONGDAE-OBJECT/OOP/wiki/15장)
+* 저녁식사
 
 
