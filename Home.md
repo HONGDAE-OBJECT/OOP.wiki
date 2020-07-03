@@ -31,6 +31,6 @@
 
 ## 6주차
 * [[15장] 디자인 패턴과 프레임워크](https://github.com/HONGDAE-OBJECT/OOP/wiki/15장)
-* 저녁식사
+* 식사?
 
 
