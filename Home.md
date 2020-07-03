@@ -16,12 +16,12 @@
 
 ## 3주차
 * [[6장] 메시지와 인터페이스 @남현우](https://github.com/HONGDAE-OBJECT/OOP/wiki/6장) 
-* [[7장] 객체 분해](https://github.com/HONGDAE-OBJECT/OOP/wiki/7장)
-* [[8장] 의존성 관리하기](https://github.com/HONGDAE-OBJECT/OOP/wiki/8장)
+* [[7장] 객체 분해 @김유철](https://github.com/HONGDAE-OBJECT/OOP/wiki/7장)
+* [[8장] 의존성 관리하기 @박종민](https://github.com/HONGDAE-OBJECT/OOP/wiki/8장)
 
 ## 4주차
-* [[9장] 유연한 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/9장)
-* [[10장] 상속과 코드 재사용](https://github.com/HONGDAE-OBJECT/OOP/wiki/10장)
+* [[9장] 유연한 설계 @구자룡](https://github.com/HONGDAE-OBJECT/OOP/wiki/9장)
+* [[10장] 상속과 코드 재사용 @고태희](https://github.com/HONGDAE-OBJECT/OOP/wiki/10장)
 
 ## 5주차
 
