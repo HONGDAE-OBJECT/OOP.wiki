@@ -22,7 +22,7 @@
 ## 4주차
 * [[9장] 유연한 설계 @구자룡](https://github.com/HONGDAE-OBJECT/OOP/wiki/9장)
 * [[10장] 상속과 코드 재사용 @고태희](https://github.com/HONGDAE-OBJECT/OOP/wiki/10장)
-* [[11장] 합성과 유연한 설계](https://github.com/HONGDAE-OBJECT/OOP/wiki/11장)
+* [[11장] 합성과 유연한 설계 @석기명](https://github.com/HONGDAE-OBJECT/OOP/wiki/11장)
 
 ## 5주차
 * [[12장] 다형성](https://github.com/HONGDAE-OBJECT/OOP/wiki/12장)
