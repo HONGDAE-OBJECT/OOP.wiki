@@ -25,9 +25,9 @@
 * [[11장] 합성과 유연한 설계 @석기명](https://github.com/HONGDAE-OBJECT/OOP/wiki/11장)
 
 ## 5주차
-* [[12장] 다형성](https://github.com/HONGDAE-OBJECT/OOP/wiki/12장)
-* [[13장] 서브클래싱과 서브타이핑](https://github.com/HONGDAE-OBJECT/OOP/wiki/13장)
-* [[14장] 일관성 있는 협력](https://github.com/HONGDAE-OBJECT/OOP/wiki/14장)
+* [[12장] 다형성 @남현우](https://github.com/HONGDAE-OBJECT/OOP/wiki/12장)
+* [[13장] 서브클래싱과 서브타이핑 @김유철](https://github.com/HONGDAE-OBJECT/OOP/wiki/13장)
+* [[14장] 일관성 있는 협력 @박종민](https://github.com/HONGDAE-OBJECT/OOP/wiki/14장)
 
 ## 6주차
 * [[15장] 디자인 패턴과 프레임워크](https://github.com/HONGDAE-OBJECT/OOP/wiki/15장)
